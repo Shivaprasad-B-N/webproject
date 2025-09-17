@@ -1,0 +1,167 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  background: #e78822;
+  padding: 15px 40px;
+  cursor: pointer;
+  }
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 40px;
+}
+nav ul li {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  background: url("pexels-robin-stickel-70497.jpg") no-repeat center/cover;
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+.hero h1 {
+  font-size: 48px;
+  letter-spacing: 10px;
+}
+.hero .btn {
+  margin-top: 20px;
+  background: #ff5722;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Content Section */
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px;
+  gap: 60px;
+}
+
+/* Image Grid */
+.gallery {
+  display: flex;
+  gap: 20px;
+}
+.left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.gallery img {
+  width: 220px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.right-col img {
+  width: 240px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Text Block */
+.text-block {
+  background: #ff5722;
+  padding: 40px;
+  color: #fff;
+  max-width: 400px;
+   border-radius: 20px;
+}
+.text-block h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.text-block p {
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  color: #000;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.btn-outline img {
+  width: 20px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .content {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+  .gallery {
+    justify-content: center;
+  }
+}
+/* Default nav */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+.hamburger {
+  
+  width: 20px;
+  cursor: pointer;
+}
+
+/* Show hamburger on small screens */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* hide full menu */
+  }
+  .hamburger {
+    display: block; /* show hamburger */
+  }
+}
+body{
+    background-color: #e4852b55;
+}
+#zoom1:hover{
+  transform: scale(1.1);
+}
+#zoom2:hover{
+  transform: scale(1.1);
+}
+#zoom3:hover{
+  transform: scale(1.1);
+}
+#s1:hover{
+  color: rgb(59, 31, 182);
+ 
+}
